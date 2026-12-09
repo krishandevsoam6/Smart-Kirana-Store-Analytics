@@ -1,0 +1,148 @@
+Feature,Importance
+numeric__sales_lag_1,0.19507558607734765
+numeric__sales_rolling_mean_7,0.1830192690358964
+numeric__sales_rolling_mean_28,0.1599611132616874
+numeric__sales_lag_7,0.1479087674897647
+numeric__sales_lag_14,0.14397981988764672
+numeric__sales_lag_28,0.1064667606385901
+categorical__family_GROCERY I,0.017202174943476787
+numeric__is_weekend,0.00922907307154335
+numeric__day_of_week,0.006837273100956807
+numeric__onpromotion,0.0029689054620681164
+numeric__cluster,0.00282577284437828
+numeric__day,0.0023706501370458193
+categorical__type_A,0.0022252495750482945
+numeric__is_holiday,0.0020096096421188428
+categorical__store_nbr_47,0.0016141293368470693
+categorical__family_PRODUCE,0.001394028180729064
+numeric__year,0.001390998033456626
+numeric__dcoilwtico,0.0010893516312393506
+numeric__month,0.0010033531289779702
+categorical__type_D,0.000943996414772063
+numeric__quarter,0.0008901457377580107
+categorical__store_nbr_44,0.0007689227688251402
+numeric__week_of_year,0.0007294183310252063
+categorical__family_BEVERAGES,0.0007179611660688689
+categorical__type_B,0.0006232412830146725
+categorical__city_Quito,0.0004979904777493237
+categorical__state_Pichincha,0.00047082522451211947
+categorical__store_nbr_3,0.0003669834370757105
+categorical__family_CLEANING,0.0003625561764004704
+categorical__type_C,0.0003489825455440215
+categorical__state_Guayas,0.00033704914742304666
+categorical__store_nbr_51,0.00031480977934877214
+categorical__store_nbr_9,0.0003114219650077611
+categorical__store_nbr_2,0.00031112816355134974
+categorical__city_Loja,0.000204421614829152
+categorical__state_Loja,0.00019139534421634566
+categorical__store_nbr_49,0.0001847102898089826
+categorical__city_Guayaquil,0.00017634226076786524
+categorical__type_E,0.0001623776370342122
+categorical__store_nbr_46,0.00014819098304471838
+categorical__store_nbr_45,0.0001365926674280281
+categorical__store_nbr_38,0.00012045023655024562
+categorical__store_nbr_36,0.00010813184733574023
+categorical__store_nbr_8,0.00010681723215753377
+categorical__city_Libertad,0.00010555796535299683
+categorical__store_nbr_14,0.00010349274554308441
+categorical__state_Cotopaxi,8.924260659390553e-05
+categorical__state_Chimborazo,8.199581880095831e-05
+categorical__family_HOME CARE,8.067302950604984e-05
+categorical__city_Latacunga,7.30213640773288e-05
+categorical__city_Riobamba,6.71389875236052e-05
+categorical__store_nbr_27,6.074822968932898e-05
+"categorical__family_LIQUOR,WINE,BEER",5.572728913470046e-05
+categorical__family_PERSONAL CARE,4.909565927447902e-05
+categorical__store_nbr_1,4.782365854030857e-05
+categorical__family_DAIRY,4.697500751761476e-05
+categorical__city_Cayambe,4.6552843833868026e-05
+categorical__family_MEATS,4.547230931249048e-05
+categorical__city_Cuenca,4.320680783589148e-05
+categorical__state_Manabi,4.12689737738278e-05
+categorical__store_nbr_7,3.9494942844524925e-05
+categorical__city_Ambato,3.728578008166062e-05
+categorical__store_nbr_4,3.5745579662827955e-05
+categorical__state_Azuay,3.3804177056376224e-05
+categorical__family_DELI,3.341248458860267e-05
+categorical__store_nbr_39,3.20228955000308e-05
+categorical__store_nbr_37,2.9134735405886855e-05
+categorical__family_FROZEN FOODS,2.8208656174879313e-05
+categorical__store_nbr_23,2.8100292492441253e-05
+categorical__state_Tungurahua,2.635718222890004e-05
+categorical__family_POULTRY,2.5814067322478657e-05
+categorical__store_nbr_11,2.509731999625256e-05
+categorical__store_nbr_10,2.4692129580650233e-05
+categorical__store_nbr_17,2.4684704056215522e-05
+categorical__store_nbr_13,2.304858404712753e-05
+categorical__city_Daule,2.2037232595916488e-05
+categorical__city_Manta,2.1557371205583087e-05
+categorical__city_Babahoyo,2.0759731494910257e-05
+categorical__state_Los Rios,1.980533084694543e-05
+categorical__family_BREAD/BAKERY,1.8193189331878673e-05
+categorical__store_nbr_24,1.7821885354451503e-05
+categorical__store_nbr_48,1.7601215857636263e-05
+categorical__store_nbr_53,1.7517456809659e-05
+categorical__store_nbr_33,1.3927075472181063e-05
+categorical__store_nbr_20,1.3613380944389101e-05
+categorical__state_El Oro,1.310680479508607e-05
+categorical__store_nbr_43,1.2001332851707874e-05
+categorical__store_nbr_6,1.190056059883345e-05
+categorical__store_nbr_19,1.0585961005314691e-05
+categorical__store_nbr_50,1.0196428805035163e-05
+categorical__store_nbr_31,9.993903389499376e-06
+categorical__store_nbr_18,9.35021022108479e-06
+categorical__city_Guaranda,9.00265117750992e-06
+categorical__store_nbr_12,8.810753311018664e-06
+categorical__family_EGGS,8.712049607428509e-06
+categorical__store_nbr_29,8.024433453551318e-06
+categorical__city_Machala,7.708108063008608e-06
+categorical__store_nbr_35,7.166724229894763e-06
+categorical__city_Quevedo,7.102803262637296e-06
+categorical__store_nbr_41,6.808114588614109e-06
+categorical__store_nbr_34,6.511998502015813e-06
+categorical__store_nbr_16,6.471067089489575e-06
+categorical__store_nbr_30,6.1360036815347746e-06
+categorical__store_nbr_40,5.8144900111590426e-06
+categorical__city_Esmeraldas,5.660755028388646e-06
+categorical__state_Esmeraldas,5.539309820105257e-06
+categorical__state_Bolivar,5.5188919806884e-06
+categorical__city_Playas,4.788669310761013e-06
+categorical__city_Santo Domingo,4.218887502623066e-06
+categorical__state_Santo Domingo de los Tsachilas,4.170686094733575e-06
+categorical__store_nbr_15,3.989448249187767e-06
+categorical__state_Imbabura,3.670458546651992e-06
+categorical__store_nbr_32,3.5384647277305656e-06
+categorical__store_nbr_26,2.7680672969711057e-06
+categorical__state_Santa Elena,2.026294621824726e-06
+categorical__city_Ibarra,1.885490225039519e-06
+categorical__store_nbr_5,1.8476206045343184e-06
+categorical__store_nbr_21,1.5844344079563125e-06
+categorical__store_nbr_25,1.5708574973829408e-06
+categorical__store_nbr_28,1.4819525927802166e-06
+categorical__family_PREPARED FOODS,1.4320748192294215e-06
+categorical__city_Salinas,8.971454609346042e-07
+categorical__state_Pastaza,8.20510772827631e-07
+categorical__family_HOME AND KITCHEN I,5.784301946111584e-07
+categorical__city_El Carmen,4.064781681014838e-07
+categorical__store_nbr_54,2.8020053185983257e-07
+categorical__family_HOME AND KITCHEN II,2.3085227009281526e-07
+categorical__family_GROCERY II,2.1881124322613624e-07
+categorical__family_SEAFOOD,1.7610387854071717e-07
+categorical__store_nbr_42,1.58005561065817e-07
+categorical__family_LADIESWEAR,1.2582563331837769e-07
+categorical__store_nbr_22,1.013719539103576e-07
+categorical__family_CELEBRATION,8.218618823002106e-08
+categorical__city_Puyo,7.578526374659512e-08
+categorical__family_LINGERIE,7.506123026941062e-08
+categorical__family_AUTOMOTIVE,5.784162169191956e-08
+categorical__family_PLAYERS AND ELECTRONICS,5.217455083588698e-08
+categorical__family_LAWN AND GARDEN,3.54514215012347e-08
+categorical__family_BEAUTY,2.3343563799041463e-08
+categorical__family_SCHOOL AND OFFICE SUPPLIES,1.3834128161223404e-08
+categorical__family_MAGAZINES,7.219773736339461e-09
+categorical__family_PET SUPPLIES,3.4413137462456525e-09
+categorical__family_HARDWARE,3.0959880867699877e-09
+categorical__family_HOME APPLIANCES,7.9696226825945e-10
+categorical__family_BABY CARE,3.626259106501455e-10
+categorical__family_BOOKS,3.9699492230207745e-13
+categorical__store_nbr_52,0.0

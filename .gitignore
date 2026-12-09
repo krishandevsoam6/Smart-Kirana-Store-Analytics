@@ -1,0 +1,15 @@
+# Python environment
+Lib/
+Scripts/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Sensitive files
+.env
+
+# Temporary files
+*.log
+# Large dataset file
+data/favorita/train.csv
